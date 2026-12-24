@@ -1,0 +1,14 @@
+{
+  "uuid": "garden.sandboxdefaults",
+  "name": "沙盒默认设置",
+  "description": "每次进入沙盒开启免费种植、无冷却、免费能量豆，关闭天降阳光。局内仍可手动调整。",
+  "version": "1.0.0",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "js": {
+    "entry": "scripts/main.js",
+    "startup": true,
+    "reloadable": false,
+    "requiresTrustedExecution": true
+  }
+}
